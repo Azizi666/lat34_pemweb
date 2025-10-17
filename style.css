@@ -1,0 +1,119 @@
+body {
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 30px;
+    margin: 20px;
+    width: 90%;
+    max-width: 800px;
+    box-sizing: border-box;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border: 3px solid #eeeeee;
+}
+
+.profile-details {
+    flex: 1;
+}
+
+.profile-name {
+    color: #1a202c;
+    margin-top: 0;
+    margin-bottom: 5px;
+}
+
+.profile-title {
+    color: #6f42c1;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.profile-bio {
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.profile-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+    padding-left: 20px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.skill-item {
+    background-color: #eef2f7;
+    color: #4a5568;
+    padding: 5px 10px;
+}
+
+.profile-cta {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 15px;
+    border: 2px solid #6f42c1;
+}
+
+.btn-primary {
+    background-color: #6f42c1;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background-color: #ffffff;
+    color: #6f42c1;
+}
+
+.btn-primary:hover {
+    background-color: #5a359a;
+    border-color: #5a359a;
+}
+
+.btn-secondary:hover {
+    background-color: #f4f0fa;
+}
+
+.btn:active {
+    background-color: #4a2c7a;
+    border-color: #4a2c7a;
+    color: #ffffff;
+}
+
+@media (max-width: 768px) {
+    .profile-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .profile-skills {
+        justify-content: center;
+        padding-left: 0;
+    }
+
+    .profile-cta {
+        justify-content: center;
+    }
+}
